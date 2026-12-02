@@ -12,7 +12,12 @@
 */
 
 const GALLERY_MEDIA = [
-
+{
+        type: "image",
+        title: "ahhh",
+        category: "Ai",
+        src: "assets/gallery/Burton.jpg"
+    },
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
