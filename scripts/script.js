@@ -179,6 +179,11 @@ const musicCoverStatus = document.getElementById("musicCoverStatus");
 
 const playlist = [
     {
+        title: "MONTAGEM UNKNOWN (Slowed)",
+        artist: "~~~",
+        src: "assets/musics/MONTAGEM UNKNOWN (Slowed).m4a"
+    },
+    {
         title: "PayDay",
         artist: "Payday2 official soundtrack",
         src: "assets/musics/music3.mp3"
