@@ -3,20 +3,19 @@
    Add your files inside assets/gallery/
 ===================================== */
 
-/*
-  HOW TO ADD MEDIA:
-  image: { type: "image", title: "TITLE", category: "CATEGORY", src: "assets/gallery/photo.jpg" }
-  video: { type: "video", title: "TITLE", category: "CATEGORY", src: "assets/gallery/video.mp4", poster: "assets/gallery/video-cover.jpg" }
-
-  Keep image and video source files in the assets/gallery/ folder.
-*/
 
 const GALLERY_MEDIA = [
-{
+    {
         type: "image",
         title: "ahhh",
         category: "Ai",
         src: "assets/gallery/Burton.jpg"
+    },
+    {
+        type: "image",
+        title: "My map 😆",
+        category: "sons of the GANGAL DADA",
+        src: "assets/gallery/sons.png"
     },
 ];
 
